@@ -1,0 +1,20 @@
+# Build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Mac
+.DS_Store
+
+# Executables
+*.o
+*.out
+*.exe
+
+# Debug symbols
+*.dSYM/
+
+# IDE
+.vscode/
+.idea/
